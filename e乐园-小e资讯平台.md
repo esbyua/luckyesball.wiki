@@ -1,4 +1,4 @@
-Welcome to the [web.luckyesball.com 资讯平台](http://web.luckyesball.com/play.html) wiki!
+Welcome to the [web.luckyesball.com 资讯平台](http://luckyesball.com/play.html) wiki!
 
 [web.luckyesball.com](web.luckyesball.com)
 
